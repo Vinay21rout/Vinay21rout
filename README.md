@@ -38,7 +38,7 @@ Hi 👋 I'm **Vinay Kumar Rout**, a B.Tech AI/ML student at **O.P. Jindal Univer
     </td>
     <td align="center" width="25%" style="background: #111827; border: 1px solid #374151; border-radius: 6px; padding: 10px;">
       <span style="color: #9ca3af; font-size: 0.9em;">Total Repos</span><br>
-      <strong style="font-size: 1.5em; color: #10b981;"><!-- DYNAMIC_REPOS_VAL -->28<!-- DYNAMIC_REPOS_VAL_END --></strong>
+      <strong style="font-size: 1.5em; color: #10b981;"><!-- DYNAMIC_REPOS_VAL -->29<!-- DYNAMIC_REPOS_VAL_END --></strong>
     </td>
     <td align="center" width="25%" style="background: #111827; border: 1px solid #374151; border-radius: 6px; padding: 10px;">
       <span style="color: #9ca3af; font-size: 0.9em;">Hackathons Entered</span><br>
@@ -149,31 +149,31 @@ Hi 👋 I'm **Vinay Kumar Rout**, a B.Tech AI/ML student at **O.P. Jindal Univer
 
 ### ⚡ Recent GitHub Activity
 <!-- ACTIVITY_LOG_START -->
-- No recent public activity recorded.
+- 🌿 Created branch `main` in `aamantran-restaurant`
 <!-- ACTIVITY_LOG_END -->
 
 ### 📁 Recently Updated Repositories
 <!-- LATEST_REPOS_START -->
+- 📁 **[aamantran-restaurant](https://github.com/Vinay21rout/aamantran-restaurant)** - `TypeScript` | ★ `0` stars<br>_Aamantran Restaurant (Raigarh) — Minimal Editorial Website, Smart Digital Menu, Table QR System, Chef Lab & Staff Desk_
 - 📁 **[Vinay21rout](https://github.com/Vinay21rout/Vinay21rout)** - `Python` | ★ `0` stars<br>_Building intelligent systems._
 - 📁 **[cashflow-copilot](https://github.com/Vinay21rout/cashflow-copilot)** - `HTML` | ★ `0` stars<br>_Building intelligent systems._
 - 📁 **[Portfolio-website](https://github.com/Vinay21rout/Portfolio-website)** - `HTML` | ★ `0` stars<br>_Building intelligent systems._
 - 📁 **[perplexity-browsing-agent](https://github.com/Vinay21rout/perplexity-browsing-agent)** - `JavaScript` | ★ `0` stars<br>_Building intelligent systems._
-- 📁 **[Perplexity-style-browsing-agent](https://github.com/Vinay21rout/Perplexity-style-browsing-agent)** - `Python` | ★ `0` stars<br>_Building intelligent systems._
 <!-- LATEST_REPOS_END -->
 
 ### 📊 Live GitHub Metrics
 <!-- STATS_LOG_START -->
-- **Public Repositories**: 28
+- **Public Repositories**: 29
 - **Total Stars Received**: 0
 - **Forks Created (Own Repos)**: 0
 - **Followers**: 0
-- **Primary Languages**: Python, Jupyter Notebook, HTML, JavaScript
+- **Primary Languages**: Python, Jupyter Notebook, HTML, JavaScript, TypeScript
 <!-- STATS_LOG_END -->
 
 ---
 
 <!-- LAST_UPDATED_START -->
-🕒 *Last synced on: Friday, Dec 04, 2026 at 01:09 PM (IST)*
+🕒 *Last synced on: Saturday, Dec 05, 2026 at 02:04 AM (IST)*
 <!-- LAST_UPDATED_END -->
 
 <div align="center">
