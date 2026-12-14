@@ -22,7 +22,7 @@
 
 Hi 👋 I'm **Vinay Kumar Rout**, a B.Tech AI/ML student at **O.P. Jindal University** (Class of 2028, CGPA 9.1). I engineer intelligent, end-to-end AI systems capable of reasoning, planning, and automating real-world workflows.
 
-- 💼 **Generative AI Intern** @ **Pivot AI** (Ongoing)
+- 💼 **Generative AI Intern** @ **Pivot AI** *(June – July 2026 · 2 Months)*
 - 🎓 **B.Tech CSE (AI/ML)** | O.P. Jindal University (CGPA: 9.1/10)
 - 📍 Dhanbad, Jharkhand, India | ✉️ [vinayrout02@gmail.com](mailto:vinayrout02@gmail.com)
 
@@ -51,7 +51,7 @@ Hi 👋 I'm **Vinay Kumar Rout**, a B.Tech AI/ML student at **O.P. Jindal Univer
   </tr>
   <tr>
     <td colspan="2" align="center" style="background: #111827; border: 1px solid #374151; border-radius: 6px; padding: 10px;">
-      <span style="color: #9ca3af; font-size: 0.9em;">Current Role</span><br>
+      <span style="color: #9ca3af; font-size: 0.9em;">Recent Role</span><br>
       <strong style="font-size: 1.1em; color: #7c3aed;">Generative AI Intern @ Pivot AI</strong>
     </td>
     <td colspan="2" align="center" style="background: #111827; border: 1px solid #374151; border-radius: 6px; padding: 10px;">
@@ -118,7 +118,7 @@ Hi 👋 I'm **Vinay Kumar Rout**, a B.Tech AI/ML student at **O.P. Jindal Univer
 
 ## 💼 Experience Timeline
 
-- **Generative AI Intern** | Pivot AI *(Ongoing)* — Building generative AI workflows, agentic pipelines, and applied LLM systems.
+- **Generative AI Intern** | Pivot AI *(June – July 2026 · 2 Months)* — Built generative AI workflows, agentic pipelines, and applied LLM systems.
 - **Web Development Intern** | InAmigos Foundation *(May 2026 – June 2026)* — Built modern web applications using Antigravity Stitch and Cursor AI.
 - **Campus Ambassador** | EDC, IIT Delhi *(Dec 2025 – Jan 2026)* — Selected to lead student engagement and entrepreneurship initiatives.
 
