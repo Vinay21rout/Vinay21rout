@@ -149,16 +149,17 @@ Hi 👋 I'm **Vinay Kumar Rout**, a B.Tech AI/ML student at **O.P. Jindal Univer
 
 ### ⚡ Recent GitHub Activity
 <!-- ACTIVITY_LOG_START -->
+- 🌿 Created branch `main` in `neetcode-submissions`
 - 🌿 Created branch `main` in `aamantran-restaurant`
 <!-- ACTIVITY_LOG_END -->
 
 ### 📁 Recently Updated Repositories
 <!-- LATEST_REPOS_START -->
+- 📁 **[vinay-brand-new-portfolio](https://github.com/Vinay21rout/vinay-brand-new-portfolio)** - `TypeScript` | ★ `0` stars<br>_Vinay Kumar Rout — GenAI & Agentic AI Engineer Portfolio (Auto-syncing GitHub, LeetCode & Profile)_
 - 📁 **[neetcode-submissions](https://github.com/Vinay21rout/neetcode-submissions)** - `Python` | ★ `0` stars<br>_My NeetCode.io problem submissions_
 - 📁 **[aamantran-restaurant](https://github.com/Vinay21rout/aamantran-restaurant)** - `TypeScript` | ★ `0` stars<br>_Aamantran Restaurant (Raigarh) — Minimal Editorial Website, Smart Digital Menu, Table QR System, Chef Lab & Staff Desk_
 - 📁 **[Vinay21rout](https://github.com/Vinay21rout/Vinay21rout)** - `Python` | ★ `0` stars<br>_Building intelligent systems._
 - 📁 **[cashflow-copilot](https://github.com/Vinay21rout/cashflow-copilot)** - `HTML` | ★ `0` stars<br>_Building intelligent systems._
-- 📁 **[Portfolio-website](https://github.com/Vinay21rout/Portfolio-website)** - `HTML` | ★ `0` stars<br>_Building intelligent systems._
 <!-- LATEST_REPOS_END -->
 
 ### 📊 Live GitHub Metrics
@@ -167,13 +168,13 @@ Hi 👋 I'm **Vinay Kumar Rout**, a B.Tech AI/ML student at **O.P. Jindal Univer
 - **Total Stars Received**: 0
 - **Forks Created (Own Repos)**: 0
 - **Followers**: 0
-- **Primary Languages**: Python, Jupyter Notebook, HTML, JavaScript, TypeScript
+- **Primary Languages**: Python, Jupyter Notebook, HTML, TypeScript, JavaScript
 <!-- STATS_LOG_END -->
 
 ---
 
 <!-- LAST_UPDATED_START -->
-🕒 *Last synced on: Sunday, Dec 13, 2026 at 06:18 PM (IST)*
+🕒 *Last synced on: Monday, Dec 14, 2026 at 01:03 PM (IST)*
 <!-- LAST_UPDATED_END -->
 
 <div align="center">
