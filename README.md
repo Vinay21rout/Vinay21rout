@@ -7,7 +7,7 @@
 <div align="center">
   <h1 style="margin: 0; font-size: 2.2em; color: #7c3aed; font-family: 'Inter', sans-serif; letter-spacing: -0.5px;">I BUILD AUTONOMOUS AI SYSTEMS</h1>
   <p style="margin: 5px 0 10px 0; font-size: 1.2em; color: #a78bfa;"><b>GenAI • Agentic AI • LangGraph • CrewAI • MCP • n8n</b></p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=9061F9&background=00000000&center=true&vCenter=true&width=500&lines=GenAI+Engineer;Machine+Learning+Intern;Agentic+AI+Developer;Computer+Vision+Enthusiast;Open+Source+Learner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=9061F9&background=00000000&center=true&vCenter=true&width=500&lines=GenAI+Engineer;Generative+AI+Intern;Agentic+AI+Developer;Computer+Vision+Enthusiast;Open+Source+Learner" alt="Typing SVG" />
   
   <br><br>
   
@@ -22,7 +22,7 @@
 
 Hi 👋 I'm **Vinay Kumar Rout**, a B.Tech AI/ML student at **O.P. Jindal University** (Class of 2028, CGPA 9.1). I engineer intelligent, end-to-end AI systems capable of reasoning, planning, and automating real-world workflows.
 
-- 💼 **ML Intern** @ [Flyrank AI](https://flyrank.ai) (Ongoing)
+- 💼 **Generative AI Intern** @ **Pivot AI** (Ongoing)
 - 🎓 **B.Tech CSE (AI/ML)** | O.P. Jindal University (CGPA: 9.1/10)
 - 📍 Dhanbad, Jharkhand, India | ✉️ [vinayrout02@gmail.com](mailto:vinayrout02@gmail.com)
 
@@ -52,7 +52,7 @@ Hi 👋 I'm **Vinay Kumar Rout**, a B.Tech AI/ML student at **O.P. Jindal Univer
   <tr>
     <td colspan="2" align="center" style="background: #111827; border: 1px solid #374151; border-radius: 6px; padding: 10px;">
       <span style="color: #9ca3af; font-size: 0.9em;">Current Role</span><br>
-      <strong style="font-size: 1.1em; color: #7c3aed;">ML Intern @ Flyrank AI</strong>
+      <strong style="font-size: 1.1em; color: #7c3aed;">Generative AI Intern @ Pivot AI</strong>
     </td>
     <td colspan="2" align="center" style="background: #111827; border: 1px solid #374151; border-radius: 6px; padding: 10px;">
       <span style="color: #9ca3af; font-size: 0.9em;">Current Focus</span><br>
@@ -118,7 +118,7 @@ Hi 👋 I'm **Vinay Kumar Rout**, a B.Tech AI/ML student at **O.P. Jindal Univer
 
 ## 💼 Experience Timeline
 
-- **Machine Learning Intern** | Flyrank AI *(Ongoing)* — Optimizing model pipelines and training workflows.
+- **Generative AI Intern** | Pivot AI *(Ongoing)* — Building generative AI workflows, agentic pipelines, and applied LLM systems.
 - **Web Development Intern** | InAmigos Foundation *(May 2026 – June 2026)* — Built modern web applications using Antigravity Stitch and Cursor AI.
 - **Campus Ambassador** | EDC, IIT Delhi *(Dec 2025 – Jan 2026)* — Selected to lead student engagement and entrepreneurship initiatives.
 
