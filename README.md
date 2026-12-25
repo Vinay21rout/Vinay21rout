@@ -38,7 +38,7 @@ Hi 👋 I'm **Vinay Kumar Rout**, a B.Tech AI/ML student at **O.P. Jindal Univer
     </td>
     <td align="center" width="25%" style="background: #111827; border: 1px solid #374151; border-radius: 6px; padding: 10px;">
       <span style="color: #9ca3af; font-size: 0.9em;">Total Repos</span><br>
-      <strong style="font-size: 1.5em; color: #10b981;"><!-- DYNAMIC_REPOS_VAL -->30<!-- DYNAMIC_REPOS_VAL_END --></strong>
+      <strong style="font-size: 1.5em; color: #10b981;"><!-- DYNAMIC_REPOS_VAL -->31<!-- DYNAMIC_REPOS_VAL_END --></strong>
     </td>
     <td align="center" width="25%" style="background: #111827; border: 1px solid #374151; border-radius: 6px; padding: 10px;">
       <span style="color: #9ca3af; font-size: 0.9em;">Hackathons Entered</span><br>
@@ -155,26 +155,26 @@ Hi 👋 I'm **Vinay Kumar Rout**, a B.Tech AI/ML student at **O.P. Jindal Univer
 
 ### 📁 Recently Updated Repositories
 <!-- LATEST_REPOS_START -->
+- 📁 **[which-account](https://github.com/Vinay21rout/which-account)** - `JavaScript` | ★ `0` stars<br>_Chrome extension that remembers which Google account you used to sign in to each site_
 - 📁 **[vinay-brand-new-portfolio](https://github.com/Vinay21rout/vinay-brand-new-portfolio)** - `TypeScript` | ★ `0` stars<br>_Vinay Kumar Rout — GenAI & Agentic AI Engineer Portfolio (Auto-syncing GitHub, LeetCode & Profile)_
 - 📁 **[neetcode-submissions](https://github.com/Vinay21rout/neetcode-submissions)** - `Python` | ★ `0` stars<br>_My NeetCode.io problem submissions_
 - 📁 **[aamantran-restaurant](https://github.com/Vinay21rout/aamantran-restaurant)** - `TypeScript` | ★ `0` stars<br>_Aamantran Restaurant (Raigarh) — Minimal Editorial Website, Smart Digital Menu, Table QR System, Chef Lab & Staff Desk_
 - 📁 **[Vinay21rout](https://github.com/Vinay21rout/Vinay21rout)** - `Python` | ★ `0` stars<br>_Building intelligent systems._
-- 📁 **[cashflow-copilot](https://github.com/Vinay21rout/cashflow-copilot)** - `HTML` | ★ `0` stars<br>_Building intelligent systems._
 <!-- LATEST_REPOS_END -->
 
 ### 📊 Live GitHub Metrics
 <!-- STATS_LOG_START -->
-- **Public Repositories**: 30
+- **Public Repositories**: 31
 - **Total Stars Received**: 0
 - **Forks Created (Own Repos)**: 0
 - **Followers**: 0
-- **Primary Languages**: Python, Jupyter Notebook, HTML, TypeScript, JavaScript
+- **Primary Languages**: Python, Jupyter Notebook, HTML, JavaScript, TypeScript
 <!-- STATS_LOG_END -->
 
 ---
 
 <!-- LAST_UPDATED_START -->
-🕒 *Last synced on: Friday, Dec 25, 2026 at 04:08 AM (IST)*
+🕒 *Last synced on: Friday, Dec 25, 2026 at 10:56 AM (IST)*
 <!-- LAST_UPDATED_END -->
 
 <div align="center">
